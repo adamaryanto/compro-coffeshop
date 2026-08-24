@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Profil Rasa | AURA ROASTERY</title>
+  <meta name="description" content="Lembar Spesifikasi Cupping Cita Rasa Kopi Spesialti Aura Roastery.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <script type="module" crossorigin src="/assets/detail-B_BTnia5.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/uiInteracts-CsaGiS-L.js">
+  <link rel="stylesheet" crossorigin href="/assets/uiInteracts-C0i7EWOQ.css?v=5">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+<span class="logo-text">AURA <span>ROASTERY</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="index.html#hero" class="nav-link">Home</a>
+        <a href="index.html#story" class="nav-link">Our Story</a>
+        <a href="index.html#menu" class="nav-link active">Menu</a>
+        <a href="index.html#experience" class="nav-link">Roasting</a>
+        <a href="index.html#visit" class="nav-link">Visit Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="index.html#visit" class="btn btn-primary btn-sm">Reserve Table</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Standalone Detail Profil Rasa Content -->
+  <main class="main-content">
+    <section class="section flavor-detail-page">
+      <div class="container">
+        
+        <!-- Top Page Navigation Header -->
+        <div class="detail-page-nav">
+          <a href="index.html#menu" class="back-to-catalog-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+            <span>Kembali Ke Katalog Menu</span>
+          </a>
+          <div class="detail-breadcrumbs">
+            <a href="index.html">AURA ROASTERY</a> / <a href="index.html#menu">KATALOG MENU</a> / <span id="detail-breadcrumb-title">SPESIFIKASI PROFIL RASA</span>
+          </div>
+        </div>
+
+        <!-- Spec Sheet Hero Grid -->
+        <div class="flavor-page-grid">
+          <!-- Left Column: Hero Image & Terroir Specs Card -->
+          <div class="flavor-left-col">
+            <div class="flavor-img-container glass-panel">
+              <img id="detail-img" src="" alt="Coffee Specialty" class="flavor-page-img">
+              <span class="flavor-badge-floating" id="detail-tag">Single Origin</span>
+            </div>
+
+            <div class="terroir-specs-card glass-panel">
+              <h5 class="section-micro-title">Spesifikasi Terroir & Olahan</h5>
+              <div class="terroir-row">
+                <span class="terroir-label">Wilayah / Terroir</span>
+                <span class="terroir-val" id="detail-origin">Takengon, Central Aceh</span>
+              </div>
+              <div class="terroir-row">
+                <span class="terroir-label">Ketinggian Tanam</span>
+                <span class="terroir-val" id="detail-altitude">1.600m MASL</span>
+              </div>
+              <div class="terroir-row">
+                <span class="terroir-label">Proses Pasca Panen</span>
+                <span class="terroir-val" id="detail-process">Natural Dry Process</span>
+              </div>
+              <div class="terroir-row">
+                <span class="terroir-label">Profil Sangrai</span>
+                <span class="terroir-val" id="detail-roast">Light-Medium Roast</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Cupping Profile, Taste Gauges & Brewing Recipe -->
+          <div class="flavor-right-col glass-panel page-glass-body">
+            <div class="flavor-header-text">
+              <span class="cupping-sheet-title">OFFICIAL CUPPING SPECIFICATION SHEET</span>
+              <h1 class="flavor-page-title" id="detail-title">Sumatra Gayo Natural</h1>
+              <div class="flavor-modal-price-row">
+                <span class="flavor-page-price" id="detail-price">Rp 48.000</span>
+                <span class="cupping-score-pill" id="detail-score">Q-Grader Score: 88.5</span>
+              </div>
+            </div>
+
+            <p class="flavor-page-desc" id="detail-desc"></p>
+
+            <!-- Flavor Notes Pills -->
+            <div class="flavor-notes-box">
+              <h5 class="section-micro-title">Catatan Cita Rasa Utama (Cupping Flavor Notes)</h5>
+              <div class="flavor-pills-wrapper" id="detail-pills">
+                <!-- Dynamic pills -->
+              </div>
+            </div>
+
+            <!-- Detailed Barista Brewing Guide Card -->
+            <div class="brewing-guide-card glass-panel">
+              <div class="brewing-card-header">
+                <span class="brewing-icon">☕</span>
+                <h5 class="section-micro-title">Rekomendasi Seduhan Barista (Pour Over V60 Protocol)</h5>
+              </div>
+
+              <div class="brewing-specs-grid">
+                <div class="brewing-spec-item">
+                  <span class="spec-lbl">Dosis Kopi & Rasio</span>
+                  <span class="spec-val" id="detail-dose">18g Kopi : 270ml Air (1:15)</span>
+                </div>
+                <div class="brewing-spec-item">
+                  <span class="spec-lbl">Suhu Air Seduh</span>
+                  <span class="spec-val" id="detail-temp">92°C - 94°C (pH Neutral)</span>
+                </div>
+                <div class="brewing-spec-item">
+                  <span class="spec-lbl">Ukuran Gilingan</span>
+                  <span class="spec-val" id="detail-grind">Medium-Fine (EK43 #7.5)</span>
+                </div>
+                <div class="brewing-spec-item">
+                  <span class="spec-lbl">Target Ekstraksi</span>
+                  <span class="spec-val" id="detail-time">2m 30s (TDS 1.38%)</span>
+                </div>
+              </div>
+
+              <div class="pouring-steps-box">
+                <h6 class="pouring-title">Tahapan Penuangan (Waktu Waktu Seduh):</h6>
+                <div class="pouring-step">
+                  <span class="pouring-time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 0 - 45 Detik</span>
+                  <span class="pouring-desc"><strong>Blooming Phase</strong> ➔ Tuang 50ml air, stir lembut 5 detik untuk peresapan merata & pelepas gas CO2 (degassing).</span>
+                </div>
+                <div class="pouring-step">
+                  <span class="pouring-time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 45 - 90 Detik</span>
+                  <span class="pouring-desc"><strong>Tuangan Ke-2</strong> ➔ Tuang hingga 160ml dengan gerakan memutar melingkar secara perlahan.</span>
+                </div>
+                <div class="pouring-step">
+                  <span class="pouring-time"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 90 - 150 Detik</span>
+                  <span class="pouring-desc"><strong>Tuangan Akhir</strong> ➔ Tuang konstan di tengah hingga 270ml, biarkan air turun utuh (drawdown selesai @ 2m 30s).</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flavor-actions">
+              <a href="index.html#visit" class="btn btn-primary btn-block">Reservasi Sesi Tasting Room</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-text">AURA <span>ROASTERY</span></span>
+        </a>
+        <p>Speciality Coffee & Artisanal Bakery. Every cup tells a story.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h5>Navigasi</h5>
+          <a href="index.html#hero">Home</a>
+          <a href="index.html#story">Our Story</a>
+          <a href="index.html#menu">Menu</a>
+          <a href="index.html#experience">Roasting</a>
+          <a href="index.html#visit">Visit Us</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 AURA ROASTERY. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

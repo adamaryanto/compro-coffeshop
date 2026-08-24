@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA ROASTERY | Speciality Coffee & Artisanal Roastery</title>
+  <meta name="description" content="Aura Roastery - High-end speciality coffee shop and roastery. Experience 3D interactive coffee storytelling, masterfully roasted beans, and artisanal pastry.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <script type="module" crossorigin src="/assets/main-ChoUxrtN.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/uiInteracts-CsaGiS-L.js">
+  <link rel="stylesheet" crossorigin href="/assets/uiInteracts-C0i7EWOQ.css?v=5">
+</head>
+<body>
+  <!-- 3D Canvas Background Container -->
+  <div id="canvas-container"></div>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="nav-container">
+      <a href="#" class="brand-logo">
+        <span class="logo-text">AURA <span>ROASTERY</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#story" class="nav-link">Our Story</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#experience" class="nav-link">Roasting</a>
+        <a href="#visit" class="nav-link">Visit Us</a>
+        <div class="nav-sidebar-cta">
+          <a href="#visit" class="btn btn-primary">Reserve Table</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#visit" class="btn btn-primary btn-sm">Reserve Table</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="nav-overlay" class="nav-overlay"></div>
+
+  <!-- Main Scrollable Content -->
+  <main class="main-content">
+    
+    <!-- SECTION 1: HERO -->
+    <section class="section hero-section" id="hero">
+      <div class="container grid-2-col hero-container">
+        <div class="hero-text-block">
+          <h1 class="hero-title">Crafted for<br><span class="highlight-text">Connoisseurs</span></h1>
+          <p class="hero-description">
+            Dedikasi tanpa kompromi pada setiap sangraian. Kami menghadirkan biji kopi kualitas tertinggi dari terroir terpilih di seluruh dunia, diekstrak dengan presisi untuk para penikmat kopi sejati.
+          </p>
+          <div class="hero-cta">
+            <a href="#menu" class="btn btn-primary btn-lg">Koleksi Menu</a>
+            <a href="#story" class="btn btn-outline btn-lg">Filosofi Roastery</a>
+          </div>
+        </div>
+        <div class="hero-3d-space"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: OUR STORY -->
+    <section class="section story-section" id="story">
+      <div class="container grid-2-col">
+        <div class="story-text-block">
+          <div class="section-tag">FILOSOFI ROASTERY</div>
+          <h2 class="section-title">Presisi, Karakter, & Craftsmanship</h2>
+          <p class="section-body">
+            Bagi kami, kopi adalah perpaduan antara sains roastery dan seni ekstraksi. Kami mengurasi biji kopi single-origin langka dari perkebunan dataran tinggi terbaik, mengolahnya dalam mikro-batch untuk mempertahankan profil aroma dan cita rasa autentiknya secara utuh.
+          </p>
+
+          <div class="features-list">
+            <div class="feature-item">
+              <div class="feature-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a10 10 0 0 1 10 10c0 5.5-4.5 10-10 10S2 17.5 2 12A10 10 0 0 1 12 2z"></path>
+                  <path d="M12 18V8"></path>
+                  <path d="M12 12c-2.5 0-5-1.5-5-4 2.5 0 5 1.5 5 4z"></path>
+                  <path d="M12 14c2.5 0 5-1.5 5-4-2.5 0-5 1.5-5 4z"></path>
+                </svg>
+              </div>
+              <div class="feature-content">
+                <h4>Direct Trade Sourcing</h4>
+                <p>Kemitraan langsung dan berkelanjutan dengan petani lokal untuk menjamin keaslian varietas dan standar specialty grade.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3.5z"></path>
+                </svg>
+              </div>
+              <div class="feature-content">
+                <h4>Micro-Batch Roasting</h4>
+                <p>Proses sangrai terkontrol dalam batch terbatas untuk memaksimalkan kompleksitas cita rasa dan keutuhan aroma alami.</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <div class="feature-content">
+                <h4>Zero-Compromise Brewing</h4>
+                <p>Ekstraksi presisi dengan kalkulasi temperatur, rasio seduh, dan kalibrasi harian oleh Barista bersertifikasi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- 3D Cup stays on the right side during this section -->
+        <div class="story-3d-space" id="story-3d-target"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SIGNATURE MENU -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">Koleksi Menu<br><span class="highlight-text">Spesialti & Craftsmanship</span></h2>
+          <p class="section-subtitle">Setiap sajian dikurasi khusus menggunakan biji kopi pilihan dan bahan mentah kelas premium untuk pengalaman rasa tak tertandingi.</p>
+        </div>
+
+        <!-- Luxury Floating Pill Menu Tabs Filter -->
+        <div class="menu-tabs-wrapper">
+          <div class="menu-tabs">
+            <button class="tab-btn active" data-category="espresso">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+              <span>Espresso Bar</span>
+              <span class="tab-count">6</span>
+            </button>
+            <button class="tab-btn" data-category="manual">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v7a6 6 0 0 0 6 6 6 6 0 0 0 6-6V2"></path><line x1="6" y1="2" x2="18" y2="2"></line><line x1="12" y1="15" x2="12" y2="22"></line><line x1="8" y1="22" x2="16" y2="22"></line></svg>
+              <span>Manual Brew</span>
+              <span class="tab-count">6</span>
+            </button>
+            <button class="tab-btn" data-category="cold">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"></path><path d="m4.93 4.93 14.14 14.14"></path><path d="m4.93 19.07 14.14-14.14"></path></svg>
+              <span>Cold Craft</span>
+              <span class="tab-count">6</span>
+            </button>
+            <button class="tab-btn" data-category="pastry">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 0-10 10c0 5.5 4.5 10 10 10s10-4.5 10-10A10 10 0 0 0 12 2z"></path><path d="M8.5 8.5A2.5 2.5 0 0 0 11 11c1.38 0 2.5 1.12 2.5 2.5"></path></svg>
+              <span>Artisanal Bakery</span>
+              <span class="tab-count">6</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Menu Grid Container -->
+        <div class="menu-grid" id="menu-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ROASTING EXPERIENCE -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="experience-card glass-panel">
+          <div class="experience-content">
+            <div class="section-tag">STANDAR SPESIALTI</div>
+            <h2 class="section-title">Sains & Seni Pemanggangan Biji Kopi</h2>
+            <p class="section-body">
+              Dari cupping score tingkat internasional hingga profil roasting yang terkalibrasi secara digital, setiap langkah kami rancang untuk kesempurnaan cita rasa di setiap cangkir.
+            </p>
+
+            <div class="stats-grid">
+              <div class="stat-item">
+                <span class="stat-num" data-count="92">0</span><span class="stat-plus">+</span>
+                <span class="stat-label">Bean Cupping Score</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num" data-count="14">0</span>
+                <span class="stat-label">Single Origin Varieties</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num" data-count="100">0</span><span class="stat-plus">%</span>
+                <span class="stat-label">Arabica Specialty Grade</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: VISIT US & RESERVATION -->
+    <section class="section visit-section" id="visit">
+      <div class="container grid-2-col">
+        <div class="visit-info-wrapper">
+          <div class="status-indicator-pill">
+            <span class="status-dot"></span>
+            <span>BUKA HARI INI • 07.00 - 22.00 WIB</span>
+          </div>
+          <h2 class="section-title visit-title-wrap">Kunjungi Roastery & Tasting Room Kami</h2>
+          <p class="section-body">
+            Nikmati suasana sanctuary hangat dengan aroma sangraian kopi pilihan secara langsung. Dirancang khusus untuk kenyamanan tasting session, reservasi meja, dan percakapan intim.
+          </p>
+
+          <div class="visit-cards-grid">
+            <div class="visit-card glass-panel">
+              <div class="visit-icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div class="visit-card-content">
+                <h5>Studio & Tasting Room</h5>
+                <p>Jl. Senopati No. 88, Kebayoran Baru, Jakarta Selatan</p>
+              </div>
+            </div>
+
+            <div class="visit-card glass-panel">
+              <div class="visit-icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              </div>
+              <div class="visit-card-content">
+                <h5>Jam Operasional</h5>
+                <p>Senin – Minggu: 07.00 – 22.00 WIB (Last Order 21.30)</p>
+              </div>
+            </div>
+
+            <div class="visit-card glass-panel">
+              <div class="visit-icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div class="visit-card-content">
+                <h5>Layanan VIP & Hotline</h5>
+                <p>+62 812-3456-7890 | reserve@auraroastery.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reservation-card glass-panel">
+          <div class="reservation-card-header">
+            <h3>Reservasi Meja & Cupping Session</h3>
+            <p>Pilih waktu terbaikmu untuk mendapatkan pengalaman tasting didampingi Master Barista kami.</p>
+          </div>
+          <form class="reservation-form" id="reservation-form">
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input type="text" id="name" required placeholder="Contoh: Alexander Pratama">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Tanggal Kunjungan</label>
+                <input type="date" id="date" required>
+              </div>
+              <div class="form-group">
+                <label for="time">Waktu Sesi</label>
+                <input type="time" id="time" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="guests">Jumlah Tamu & Jenis Sesi</label>
+              <select id="guests" required>
+                <option value="2">2 Orang - Regular Table</option>
+                <option value="4">4 Orang - Coffee Tasting Session</option>
+                <option value="6">6+ Orang - Private Cupping Workshop</option>
+              </select>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LUXURY RESERVATION CONFIRMATION MODAL -->
+  <div class="modal-overlay" id="reservation-success-modal">
+    <div class="modal-card rsvp-modal-card glass-panel">
+      <button class="modal-close" id="rsvp-modal-close">&times;</button>
+      <div class="rsvp-success-header">
+        <div class="rsvp-icon-ring">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+        </div>
+        <span class="rsvp-badge">VIP TASTING RESERVATION</span>
+        <h3 class="rsvp-modal-title">Reservasi Dikonfirmasi</h3>
+      </div>
+
+      <div class="rsvp-modal-body">
+        <p class="rsvp-greeting">
+          Terima kasih <strong id="rsvp-guest-name">Farhan Halim</strong>! Sesi kunjungan dan reservasi tempat kamu di AURA ROASTERY telah berhasil terdaftar secara resmi.
+        </p>
+
+        <div class="rsvp-details-card">
+          <div class="rsvp-detail-row">
+            <span class="rsvp-label">Nama Tamu</span>
+            <span class="rsvp-val" id="rsvp-val-name">Farhan Halim</span>
+          </div>
+          <div class="rsvp-detail-row">
+            <span class="rsvp-label">Tanggal & Waktu</span>
+            <span class="rsvp-val" id="rsvp-val-datetime">14 Agu 2026 • 15:00 WIB</span>
+          </div>
+          <div class="rsvp-detail-row">
+            <span class="rsvp-label">Sesi Kunjungan</span>
+            <span class="rsvp-val" id="rsvp-val-guests">Coffee Tasting Session</span>
+          </div>
+          <div class="rsvp-detail-row">
+            <span class="rsvp-label">Kode Tiket VIP</span>
+            <span class="rsvp-val gold-code" id="rsvp-val-code">#AURA-8942</span>
+          </div>
+        </div>
+
+        <p class="rsvp-subtext">
+          📱 Ringkasan tiket VIP ini beserta petunjuk lokasi Google Maps telah dikirimkan secara otomatis via SMS & WhatsApp ke nomor seluler kamu. Sampai jumpa di Tasting Room!
+        </p>
+
+        <button class="btn btn-primary btn-block rsvp-close-btn" id="rsvp-modal-ok-btn">Selesai & Simpan Tiket</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#" class="brand-logo">
+          <span class="logo-text">AURA <span>ROASTERY</span></span>
+        </a>
+        <p>Speciality Coffee & Artisanal Bakery. Every cup tells a story.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h5>Navigasi</h5>
+          <a href="#hero">Home</a>
+          <a href="#story">Our Story</a>
+          <a href="#menu">Menu</a>
+        </div>
+        <div>
+          <h5>Social</h5>
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+          <a href="#">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">
+      <p>&copy; 2026 AURA ROASTERY. Interactive 3D Scroll Experience by Antigravity.</p>
+    </div>
+  </footer>
+
+  <!-- Modal GLB & Custom Asset Helper -->
+  <div class="modal-backdrop" id="glb-modal">
+    <div class="modal-card glass-panel">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div class="modal-header">
+        <div class="modal-icon">📦</div>
+        <h3>Petunjuk Pemasangan Model 3D & Tekstur Bawaan</h3>
+      </div>
+      <div class="modal-body">
+        <p>Kamu bisa memasukkan file 3D Cangkir dan Biji Kopi buatanmu dengan menyimpannya di folder <code>public/assets/</code>:</p>
+        
+        <div class="guide-step">
+          <div class="step-num">1</div>
+          <div>
+            <strong>Model Cangkir Kopi (Cup)</strong>
+            <p>Simpan di: <code>public/assets/cup.glb</code> (atau <code>cup.gltf</code> / <code>cup.obj</code>)</p>
+          </div>
+        </div>
+
+        <div class="guide-step">
+          <div class="step-num">2</div>
+          <div>
+            <strong>Model Biji Kopi (Bean) & Tekstur Terpisah</strong>
+            <p>Simpan model di: <code>public/assets/bean.obj</code> (atau <code>bean.glb</code>)</p>
+            <p>Simpan gambar tekstur di: <code>public/assets/bean_texture.png</code> (atau <code>bean_texture.jpg</code>)</p>
+          </div>
+        </div>
+
+        <div class="guide-step">
+          <div class="step-num">3</div>
+          <div>
+            <strong>Atau Upload Langsung File Cangkir/Model (.glb/.gltf/.obj):</strong>
+            <input type="file" id="glb-file-input" accept=".glb,.gltf,.obj" class="file-input">
+            <label for="glb-file-input" class="btn btn-outline btn-block mt-2">
+              📂 Pilih File Model 3D dari Komputer
+            </label>
+          </div>
+        </div>
+        <div id="upload-status" class="upload-status"></div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
